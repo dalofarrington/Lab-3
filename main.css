@@ -1,19 +1,77 @@
 header {
     text-align: center;
-    background-color: red;
+    background-color: lightblue;
     color: white;
 }
 
-#ourcustomfooter {
-    text-align:center;
-    background-color: rgb(98, 98, 255);
-    color:black
+#customfooter {
+    text-align: center;
+    background-color: lightblue;
+    color: black;
 }
 
-#p1 {
-    color:rgb(126, 74, 134)
+#first {
+    color: green;
 }
 
 .second {
-    color:orangered
+    color: orangered;
 }
+
+.element {
+    float: left;
+    margin-right: 20px;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.skill {
+    width: 360px;
+    background-color: aqua;
+}
+
+.project-item {
+    width: 360px;
+    background-color: orangered;
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 16px;
+    color: white;
+}
+
+/*
+ @media (condition) {
+ Based off some code here)
+}
+ */
+
+ @media(max-width: 600px) {
+    body {
+        background-color: lightgreen;
+
+        .project-item {
+            background-color: purple;
+        }
+    } 
+ }
+
+    /* @media (min-width: 650px) { 
+        body{
+            background-color: pink;
+        }
+    } */
+
+    /*min-height & max-height*/
+
+    /* Quick Task:
+     only from 650 to 800 px make background color in body tag pink  */
+
+     @media (min-width: 650px) and (max-width: 800px) {
+        body{
+            background-color: pink
+        }
+     }
