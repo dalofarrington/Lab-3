@@ -41,6 +41,7 @@ header {
     margin-right: 20px;
     margin-bottom: 16px;
     color: white;
+    padding: 16px;
 }
 
 /*
@@ -73,5 +74,11 @@ header {
      @media (min-width: 650px) and (max-width: 800px) {
         body{
             background-color: pink
+        }
+     }
+
+     @main (max-width: 400px) {
+        .project-item{
+            width: 200px;
         }
      }
